@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <nav>Discussion Portal</nav>
+    <div id="container">
+        <section id="left-panel"> 
+            <div id="left-buttons">
+                <button id="add-discussion" >Add discussion</button>
+                <input type="text" id="search-inp" placeholder="Search discussion">
+                <button id="fav-btn">Favourites</button>
+            </div>
+            <div id="left-panel-space">
+            </div>
+        </section>
+        <section id="right-panel">
+            <form id="form" action="">
+                <h2>Welcome to Discussion Portal !</h3>
+                    <p>Enter a subject and question to get started</p>
+                    <label for="subject"></label>
+                    <input type="text" class="form-input" id="subject" placeholder="Enter the subject"></input>
+                    <textarea name="text" class="form-textarea" id="text" placeholder="Enter the comment" rows="6" cols="50"></textarea>
+                    <button type="submit" class="submitBtn">Submit</button>
+            </form>
+
+            <div class="view-discussion">
+                <section id="question">
+                </section>
+                <section id="response">
+                </section>
+            </div>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+    
+</body>
+</html>
